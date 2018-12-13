@@ -3,7 +3,7 @@
 <dependency>
     <groupId>com.cff</groupId>
     <artifactId>jpa-mapper-spring-boot-starter</artifactId>
-    <version>1.2.1</version>
+    <version>1.2.2</version>
 </dependency>
 ```
 
@@ -12,10 +12,10 @@
 <dependency>
     <groupId>com.cff</groupId>
     <artifactId>jpa-mapper-core</artifactId>
-    <version>1.2.1</version>
+    <version>1.2.2</version>
 </dependency>
 ```
-1.2版本jar包引入存在bug,使用1.2.1最好。
+1.2.2版本已经很完善。
 ***
 使用@Autowired注入List<SqlSessionFactory\> sqlSessionFactoryList;
 调用：
